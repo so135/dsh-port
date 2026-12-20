@@ -1,0 +1,28 @@
+# 依赖与构建产物
+node_modules/
+dist/
+*.zip
+*.part
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 迁移包（体积大且含隐私，别提交）
+port-bundles/
+full.zip
+dsh-bundle.zip
+dsh-port-*.zip
+
+# 本地测试残留
+*.imported[0-9]*
+*.dsh-port-imported
+*.dsh-port.bak
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

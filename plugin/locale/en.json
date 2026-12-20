@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session port bundles",
+    "description": "Export a workspace's conversations with their attachments and generated files as a portable bundle, then import them into another DeepSeek Harness.",
+    "detail": "docs/DETAIL.md"
+  }
+}

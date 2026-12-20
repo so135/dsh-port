@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "会话迁移包",
+    "description": "把历史对话连同引用的附件、生成的工作区文件打包成可移植的迁移包，并在另一台 DeepSeek Harness 上导入。",
+    "detail": "docs/DETAIL.md"
+  }
+}

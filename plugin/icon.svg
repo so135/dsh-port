@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Session port bundles">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#12313f"/>
+  <path d="M18 24.5 32 17l14 7.5v15L32 47l-14-7.5z" fill="none" stroke="#5fd0c8" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M18 24.5 32 32l14-7.5M32 32v15" fill="none" stroke="#5fd0c8" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M32 12v9m0 0-4-4m4 4 4-4" fill="none" stroke="#ffcf70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32 52v-9m0 0-4 4m4-4 4 4" fill="none" stroke="#ffcf70" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
